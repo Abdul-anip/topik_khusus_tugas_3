@@ -1,0 +1,23 @@
+{
+  "name": "notification_consumer",
+  "version": "1.0.0",
+  "description": "Consumer service for Pub-Sub notification system using RabbitMQ",
+  "main": "cmd/emailConsumer.js",
+  "scripts": {
+    "start:email": "node cmd/emailConsumer.js",
+    "start:sms": "node cmd/smsConsumer.js",
+    "start:fcm": "node cmd/fcmConsumer.js"
+  },
+  "keywords": [
+    "rabbitmq",
+    "pubsub",
+    "notification",
+    "consumer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.3.1"
+  }
+}

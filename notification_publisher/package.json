@@ -1,0 +1,23 @@
+{
+  "name": "notification_publisher",
+  "version": "1.0.0",
+  "description": "Publisher service for Pub-Sub notification system using RabbitMQ and Express",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js"
+  },
+  "keywords": [
+    "rabbitmq",
+    "pubsub",
+    "notification",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
